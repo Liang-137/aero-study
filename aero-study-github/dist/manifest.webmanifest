@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "航概 · 随身练习",
+  "short_name": "航概练习",
+  "description": "航空航天概论第5版，随时随地练习选择题。",
+  "lang": "zh-CN",
+  "start_url": "./#bank",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1744b5",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

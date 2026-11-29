@@ -1,0 +1,24 @@
+{
+  "questionCount": 1110,
+  "gradedCount": 1090,
+  "illustratedQuestions": 35,
+  "figures": 31,
+  "coreTests": "passed",
+  "browserTests": {
+    "engine": "Chrome headless",
+    "mobileViewport": "375x812",
+    "landscapeViewport": "812x375",
+    "checks": [
+      "text options",
+      "wrong and favorites",
+      "reload resume",
+      "exact multi-select",
+      "auto next",
+      "73/100 scoring",
+      "figures",
+      "offline reload",
+      "install help"
+    ]
+  },
+  "realDevice": "not tested"
+}
